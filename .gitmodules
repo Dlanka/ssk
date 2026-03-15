@@ -1,0 +1,3 @@
+[submodule "ziksa-tokens"]
+	path = ziksa-tokens
+	url = https://github.com/yashiel/ziksa-tokens.git
